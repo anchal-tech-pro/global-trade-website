@@ -1,0 +1,42 @@
+
+.update-eta {
+    margin: 15px 0;
+    padding: 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.update-eta h3 {
+    margin-bottom: 12px;
+    color: #12345a;
+}
+
+.update-eta input {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.update-eta button {
+    padding: 10px 16px;
+    background: #12345a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.update-eta button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .update-eta input,
+    .update-eta button {
+        width: 100%;
+        margin: 6px 0;
+    }
+}

@@ -1,0 +1,44 @@
+
+.estimated-delivery {
+    margin: 20px 0;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.estimated-delivery h3 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.delivery-date {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.delivery-date span {
+    color: #64748b;
+}
+
+.delivery-date strong {
+    font-size: 20px;
+    color: #087443;
+}
+
+.delivery-success {
+    color: #087443;
+    margin-top: 12px;
+}
+
+.delivery-cancelled {
+    color: #b91c1c;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .estimated-delivery {
+        padding: 15px;
+    }
+}

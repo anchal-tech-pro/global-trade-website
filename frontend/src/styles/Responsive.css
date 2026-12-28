@@ -1,0 +1,260 @@
+
+/* Global responsive settings */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    max-width: 100%;
+}
+
+/* Main containers */
+
+.container,
+.page-container,
+.dashboard-container {
+    width: min(1200px, 94%);
+    margin: auto;
+}
+
+/* Dashboard layout */
+
+.dashboard,
+.admin-dashboard,
+.customer-dashboard {
+    width: 100%;
+    padding: 24px;
+}
+
+.dashboard-cards,
+.stats-grid,
+.report-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Forms */
+
+form {
+    width: 100%;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Tables */
+
+.table-container,
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+th,
+td {
+    padding: 12px;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+    .dashboard-cards,
+    .stats-grid,
+    .report-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard,
+    .admin-dashboard,
+    .customer-dashboard {
+        padding: 18px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .container,
+    .page-container,
+    .dashboard-container {
+        width: 96%;
+    }
+
+    .dashboard-cards,
+    .stats-grid,
+    .report-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard,
+    .admin-dashboard,
+    .customer-dashboard {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+    .progress-steps {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .progress-step {
+        min-width: 65px;
+    }
+}
+
+/* ==============================
+   MOBILE NAVBAR
+================================ */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        z-index: 1000;
+    }
+
+    .nav-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 4%;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        order: 3;
+        padding: 8px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 10px;
+        text-align: left;
+    }
+
+    .nav-actions {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        order: 4;
+        padding: 8px 0 12px;
+    }
+
+    .nav-actions.active {
+        display: flex;
+    }
+
+    .nav-actions a {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* Hamburger menu visibility and alignment fix */
+
+@media (max-width: 768px) {
+
+    .nav-container {
+        position: relative;
+        flex-wrap: nowrap;
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 4%;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #ffffff;
+        font-size: 30px;
+        font-weight: bold;
+        z-index: 1001;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .logo {
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,63 @@
+
+.delivery-progress {
+    margin: 20px 0;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.progress-steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.progress-step {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #9ca3af;
+}
+
+.step-circle {
+    display: flex;
+    width: 34px;
+    height: 34px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #9ca3af;
+    border-radius: 50%;
+}
+
+.progress-step.completed {
+    color: #087443;
+}
+
+.progress-step.completed .step-circle {
+    background: #087443;
+    color: white;
+    border-color: #087443;
+}
+
+.step-label {
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.cancelled {
+    color: #b91c1c;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .progress-steps {
+        flex-wrap: wrap;
+    }
+
+    .progress-step {
+        min-width: 65px;
+    }
+}
